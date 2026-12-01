@@ -21,7 +21,7 @@ I'm a Senior Data Engineer and Microsoft Fabric Technical Lead at **AmaliTech** 
 **Machine Learning Engineer** · July 2021 to May 2023<br>
 **Junior Machine Learning Engineer** · December 2020 to July 2021
 
-- Built and deployed face detection models into production within 6 months, including spoof, occlusion and Black versus white face detection, and earned an early promotion.
+- Built and deployed face detection models into production within 6 months, including spoof and occlusion detection, and earned an early promotion.
 - Researched deepfake vulnerabilities in digital KYC systems to strengthen fraud detection.
 - Used Amazon SageMaker, MLflow and Weights & Biases for model tracking, reproducibility and deployment.
 - Coordinated computer vision model testing, dataset cleaning and codebase optimisation, improving pipeline efficiency by 5%.
@@ -31,7 +31,6 @@ I'm a Senior Data Engineer and Microsoft Fabric Technical Lead at **AmaliTech** 
 **Founder, Tech Resume Writer and LinkedIn Strategist** · March 2024 to present
 
 - Help tech professionals with resumes and LinkedIn profiles, working with clients in the US, India, Canada, Ghana, Kenya, Nigeria, Spain and Tanzania.
-- 68% client interview rate and 85% job placement rate within 3 to 4 months.
 - Clients span data engineering, software development, product management, machine learning and more.
 
 ### Earlier roles
